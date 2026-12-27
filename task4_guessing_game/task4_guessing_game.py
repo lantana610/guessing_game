@@ -15,3 +15,9 @@ def evaluate_guess(secret, guess):
         "too high" if guess > secret
         "too low" if guess < secret
     """
+
+    if guess == secret:
+        return "correct"
+    if guess > secret:
+        return "too high"
+    return "too low"
