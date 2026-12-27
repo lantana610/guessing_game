@@ -22,4 +22,11 @@ def main():
     sys.stdout = Tee(sys.stdout, log_file)
 
     try:
-        
+        print(f"\n=== Run: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} ===")
+        print("=" * 40)
+        print("Number Guessing Game")
+        print("=" * 40)
+
+        while true:
+            secret = generate_secret_number(1, 100)
+            guess_count = 0
