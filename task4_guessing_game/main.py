@@ -15,4 +15,11 @@ class Tee:
     def flush(self):
         for s in self.streams:
             s.flush()
-            
+
+def main():
+    log_file = open("sample_output.txt", "a")
+    original_stdout = sys.stdout
+    sys.stdout = Tee(sys.stdout, log_file)
+
+    try:
+        
