@@ -41,4 +41,12 @@ def main():
                 except ValueError:
                     print("Please enter a whole number.")
                     continue
+                if guess < 1 or guess > 100:
+                    print("Out of range — pick a number between 1 and 100.")
+                    continue
+
+                guess_count += 1
+                result = evaluate_guess(secret, guess)
+
+
                 
