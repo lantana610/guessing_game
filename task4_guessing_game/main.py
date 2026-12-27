@@ -48,5 +48,23 @@ def main():
                 guess_count += 1
                 result = evaluate_guess(secret, guess)
 
+                if result == "correct":
+                    print(f"\nCorrect! The number was {secret}.")
+                    print(f"You got it in {guess_count} guess(es).")
+                    break
+                elif result == "too high":
+                    print("Too high! Try again.")
+                else:
+                    print("Too low! Try again.")
+                
+                # --- play again or exit ---
+            choice = input(
+                "\nPress Enter to play again, or type 'exit' to quit: "
+            ).strip().lower()
 
+            if choice in ("exit", "quit", "q", "no", "n"):
+                print("Thanks for playing. Goodbye!")
+                break
+    except KeyboardInterrupt:
+        print("\n\nInterrupted. Goodbye!")
                 
