@@ -67,4 +67,11 @@ def main():
                 break
     except KeyboardInterrupt:
         print("\n\nInterrupted. Goodbye!")
-                
+
+    finally:
+        sys.stdout = original_stdout
+        log_file.close()
+
+
+if __name__ == "__main__":
+    main()        
