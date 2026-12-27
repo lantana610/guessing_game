@@ -27,6 +27,18 @@ def main():
         print("Number Guessing Game")
         print("=" * 40)
 
-        while true:
+        while True:
             secret = generate_secret_number(1, 100)
             guess_count = 0
+
+            print("\nI'm thinking of a number between 1 and 100.")
+            print("Try to guess it!")
+
+            # --- inner loop: keep guessing until correct ---
+            while True:
+                try:
+                    guess = int(input("Your guess: "))
+                except ValueError:
+                    print("Please enter a whole number.")
+                    continue
+                
