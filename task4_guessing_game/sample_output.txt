@@ -1,0 +1,29 @@
+
+=== Run: 2026-12-27 18:41:39 ===
+========================================
+Number Guessing Game
+========================================
+
+I'm thinking of a number between 1 and 100.
+Try to guess it!
+Your guess: Too low! Try again.
+Your guess: Too high! Try again.
+Your guess: Too low! Try again.
+Your guess: Too high! Try again.
+Your guess: Too low! Try again.
+Your guess: Too high! Try again.
+Your guess: Too high! Try again.
+Your guess: Too high! Try again.
+Your guess: Please enter a whole number.
+Your guess: Out of range — pick a number between 1 and 100.
+Your guess: Too high! Try again.
+Your guess: Please enter a whole number.
+Your guess: Too low! Try again.
+Your guess: Too low! Try again.
+Your guess: Too high! Try again.
+Your guess: Too high! Try again.
+Your guess: 
+Correct! The number was 53.
+You got it in 14 guess(es).
+
+Press Enter to play again, or type 'exit' to quit: Thanks for playing. Goodbye!
