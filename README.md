@@ -16,3 +16,12 @@ the player guesses until they get it right, with hints and a guess counter.
 - Input validation (non-numbers, out-of-range rejected without counting)
 - Play again loop
 - Every session logged to sample_output.txt
+
+## Sample run
+    Your guess: 50
+    Too low! Try again.
+    Your guess: 75
+    Too high! Try again.
+    Your guess: 62
+    Correct! The number was 62.
+    You got it in 3 guess(es).
