@@ -25,3 +25,10 @@ the player guesses until they get it right, with hints and a guess counter.
     Your guess: 62
     Correct! The number was 62.
     You got it in 3 guess(es).
+
+## Test cases
+- Guess equals secret → "correct"
+- Guess > secret → "too high"
+- Guess < secret → "too low"
+- Non-numeric input → error message, no guess counted
+- Out-of-range input → error message, no guess counted
